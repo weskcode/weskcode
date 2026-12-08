@@ -85,10 +85,10 @@ Indie Apple developer in NYC. I ship small, private iOS and macOS apps in Swift,
   </tr>
   <tr>
     <td width="44" align="center" valign="middle">
-      <img src="assets/icons/unstuck.png" width="26" height="26" alt="Unstuck">
+      <a href="https://github.com/weskcode/unstuck-privacy"><img src="assets/icons/unstuck.png" width="26" height="26" alt="Unstuck"></a>
     </td>
     <td valign="middle">
-      <strong>Unstuck</strong>: private iOS app to name what you are avoiding, spot the blocker, and start a 2-minute step. (<a href="https://github.com/weskcode/unstuck-privacy">Privacy</a>)
+      <strong><a href="https://github.com/weskcode/unstuck-privacy">Unstuck</a></strong>: private iOS app to name what you are avoiding, spot the blocker, and start a 2-minute step.
     </td>
   </tr>
   <tr>
