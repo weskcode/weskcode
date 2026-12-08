@@ -1,6 +1,8 @@
 # Wes Keetch
 
-iOS and macOS engineer in NYC. I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform desktop apps in Rust.
+iOS and macOS engineer in NYC. 
+
+I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform desktop apps in Rust.
 
 <sub>3 iOS apps on the App Store · 2 free open-source Mac apps on GitHub · Open to iOS and macOS roles · <a href="mailto:weskcode@duck.com">weskcode@duck.com</a> · <a href="https://www.linkedin.com/in/wesley-keetch/">LinkedIn</a></sub>
 
