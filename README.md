@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
+  <img alt="Wes Keetch 12-month shipping timeline and contribution heatmap" src="assets/heatmap-dark.svg" width="100%">
+</picture>
+
 # Wes Keetch
 
 iOS and macOS engineer in NYC. 
