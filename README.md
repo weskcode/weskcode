@@ -6,11 +6,11 @@
 
 # Wes Keetch
 
-iOS and macOS engineer in NYC. 
+iOS and macOS engineer in NYC.
 
-I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform desktop apps in Rust.
+I build native Apple apps in Swift 6, SwiftUI, and SwiftData, plus desktop apps in Rust.
 
-<sub>3 iOS apps on the App Store · 2 free open-source Mac apps on GitHub · Open to iOS and macOS roles · <a href="mailto:weskcode@duck.com">weskcode@duck.com</a> · <a href="https://www.linkedin.com/in/wesley-keetch/">LinkedIn</a></sub>
+Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/) · [All apps](https://weskcode.github.io/littlelink/)
 
 ## On the App Store (iOS)
 
@@ -21,7 +21,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://apps.apple.com/us/app/neuronook/id6745560129">NeuroNook</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/started-mar-2025.svg" height="18" align="absmiddle" alt="Started Mar 2025"> <img src="assets/badges/updated-may-2025.svg" height="18" align="absmiddle" alt="Updated May 2025"><br>
-      Private mood journal and ADHD-friendly check-in app where daily entries grow a SwiftUI neighborhood.<br>
+      Private mood journal where daily ADHD-friendly check-ins grow a SwiftUI neighborhood.<br>
       <sub><a href="https://apps.apple.com/us/app/neuronook/id6745560129">App Store</a> · <a href="https://neuronook.app/">Website</a> · iPadOS · SwiftUI, SwiftData, WidgetKit</sub>
     </td>
   </tr>
@@ -31,7 +31,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://apps.apple.com/us/app/ai-quest-learn-ai-vocabulary/id6817204527">AI Quest</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/started-sep-2026.svg" height="18" align="absmiddle" alt="Started Sep 2026"> <img src="assets/badges/updated-dec-2026.svg" height="18" align="absmiddle" alt="Updated Dec 2026"><br>
-      Offline iOS app that teaches beginner AI vocabulary through 3 to 5 minute lessons and quizzes.<br>
+      Free offline lessons and quizzes that teach AI vocabulary in 3 to 5 minutes.<br>
       <sub><a href="https://apps.apple.com/us/app/ai-quest-learn-ai-vocabulary/id6817204527">App Store</a> · Free · SwiftUI</sub>
     </td>
   </tr>
@@ -41,7 +41,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://apps.apple.com/us/app/toilet-health-timer-rhoids/id6772689484">RHOIDS</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/open-source-mit.svg" height="18" align="absmiddle" alt="Open Source · MIT"> <img src="assets/badges/started-aug-2026.svg" height="18" align="absmiddle" alt="Started Aug 2026"> <img src="assets/badges/updated-nov-2026.svg" height="18" align="absmiddle" alt="Updated Nov 2026"><br>
-      Private bathroom timer for iPhone and Apple Watch with Live Activities, Screen Time Focus Lock, and 12 localizations.<br>
+      Private iPhone and Apple Watch bathroom timer with Live Activities, Focus Lock, and 12 languages.<br>
       <sub><a href="https://apps.apple.com/us/app/toilet-health-timer-rhoids/id6772689484">App Store</a> · <a href="https://github.com/weskcode/rhoids">GitHub</a> · watchOS · AlarmKit, WidgetKit, StoreKit 2</sub>
     </td>
   </tr>
@@ -56,7 +56,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/weskcode/cheatsheet">CheatSheet</a></strong> &nbsp;<img src="assets/badges/macos.svg" height="18" align="absmiddle" alt="macOS"> <img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/free-open-source.svg" height="18" align="absmiddle" alt="Free &amp; Open Source"> <img src="assets/badges/started-jun-2026.svg" height="18" align="absmiddle" alt="Started Jun 2026"> <img src="assets/badges/updated-dec-2026.svg" height="18" align="absmiddle" alt="Updated Dec 2026"><br>
-      Native macOS, iOS, and iPadOS app with WidgetKit extensions for keeping one pinned note of commands, snippets, and checklists. No accounts, no cloud.<br>
+      Pin one note for commands, snippets, and checklists with desktop and phone widgets. No cloud.<br>
       <sub><a href="https://github.com/weskcode/cheatsheet">GitHub</a> · <a href="https://cheatsheet.apphq.online/">Website</a> · <a href="https://apps.apple.com/us/app/liquid-glass-notes-cheatsheet/id6784109231">Mac App Store</a> · MIT · Swift, SwiftUI, WidgetKit</sub>
     </td>
   </tr>
@@ -66,7 +66,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/weskcode/nudge">Nudge</a></strong> &nbsp;<img src="assets/badges/macos.svg" height="18" align="absmiddle" alt="macOS"> <img src="assets/badges/free-open-source.svg" height="18" align="absmiddle" alt="Free &amp; Open Source"> <img src="assets/badges/started-sep-2026.svg" height="18" align="absmiddle" alt="Started Sep 2026"><br>
-      Cross-platform menu bar app for gentle fullscreen break reminders. Signed and notarized for Apple silicon.<br>
+      Menu bar app for fullscreen break reminders. Signed and notarized for Apple silicon.<br>
       <sub><a href="https://github.com/weskcode/nudge">GitHub</a> · <a href="https://github.com/weskcode/nudge/releases/latest">Download</a> · Windows, Linux · MIT · Rust, Tauri</sub>
     </td>
   </tr>
@@ -74,10 +74,10 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
 
 ## Open source contributions
 
-- **[PortableDoughnut/iOS-Dev-Calendar](https://github.com/PortableDoughnut/iOS-Dev-Calendar/pulls?q=is%3Apr+is%3Amerged+author%3Aweskcode)**: 11 merged PRs covering CalendarView, TaskView, CSV and JSON loaders, and model refactors in Swift.
-- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/issues?q=author%3Aweskcode)**: 6 issues filed (3 closed) across iOS, macOS permissions, chat header layout, and thread titles.
-- **[elie222/rakazo](https://github.com/elie222/rakazo/issues?q=author%3Aweskcode)**: 2 issues filed (both closed) for a Claude sign-in default-model bug and per-message token and cost hover.
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/issues/45850)** and **[omacom/omarchy](https://github.com/omacom/omarchy/issues/19343)**: bug reports for Claude background-wait handling (closed) and non-interactive shell updates.
+- [PortableDoughnut/iOS-Dev-Calendar](https://github.com/PortableDoughnut/iOS-Dev-Calendar/pulls?q=is%3Apr+is%3Amerged+author%3Aweskcode): 11 merged PRs (CalendarView, TaskView, CSV/JSON loaders, Swift model refactors).
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/issues?q=author%3Aweskcode): 6 issues filed (3 closed) across iOS, macOS permissions, chat layout, and threads.
+- [elie222/rakazo](https://github.com/elie222/rakazo/issues?q=author%3Aweskcode): 2 issues filed (both closed) for a sign-in model bug and per-message cost hover.
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code/issues/45850) and [omacom/omarchy](https://github.com/omacom/omarchy/issues/19343): bug reports on agent wait calls (closed) and non-interactive shell updates.
 
 ## Also built
 
@@ -88,7 +88,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://sunhat.apphq.online/">SunHat</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/open-source-mit.svg" height="18" align="absmiddle" alt="Open Source · MIT"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-jul-2025.svg" height="18" align="absmiddle" alt="Started Jul 2025"><br>
-      iOS app that triggers reminders from live WeatherKit forecast conditions. (<a href="https://github.com/weskcode/sunhat">GitHub</a>)
+      Triggers reminders from live WeatherKit forecast conditions. (<a href="https://github.com/weskcode/sunhat">GitHub</a>)
     </td>
   </tr>
   <tr>
@@ -97,7 +97,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://tweetstreak.apphq.online/">TweetStreak</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-oct-2026.svg" height="18" align="absmiddle" alt="Started Oct 2026"><br>
-      iOS daily posting goal tracker with heatmaps and Home Screen widgets.
+      Daily posting tracker with heatmaps and Home Screen widgets.
     </td>
   </tr>
   <tr>
@@ -106,7 +106,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/weskcode/unstuck-privacy">Unstuck</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-sep-2026.svg" height="18" align="absmiddle" alt="Started Sep 2026"><br>
-      Private iOS app to name what you are avoiding, spot the blocker, and start a 2-minute step.
+      Name what you are avoiding, spot the blocker, and start a 2-minute step.
     </td>
   </tr>
   <tr>
@@ -115,7 +115,7 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://quotereaper.apphq.online/">QuoteReaper</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-mar-2026.svg" height="18" align="absmiddle" alt="Started Mar 2026"><br>
-      Unofficial Red Rising iOS companion with 213 quotes, a daily widget, and trivia.
+      Unofficial Red Rising companion with 213 quotes, a daily widget, and trivia.
     </td>
   </tr>
   <tr>
@@ -124,14 +124,14 @@ I ship native Apple apps in Swift 6, SwiftUI, and SwiftData, plus cross-platform
     </td>
     <td valign="middle">
       <strong><a href="https://words-of-winter.apphq.online/">Words of Winter</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-jul-2026.svg" height="18" align="absmiddle" alt="Started Jul 2026"><br>
-      Dark fantasy quote collection and trivia app for iOS in Swift 6 and SwiftData.
+      Dark fantasy quotes and trivia built in Swift 6 and SwiftData.
     </td>
   </tr>
 </table>
 
 ## Stack
 
-- **Apple:** Swift 6, SwiftUI, SwiftData, WidgetKit, AlarmKit, WeatherKit, StoreKit 2, Live Activities, watchOS
-- **Desktop & shipping:** Rust, Tauri, Xcode Cloud, Swift Testing, Git, App Store Connect
+- Apple: Swift 6, SwiftUI, SwiftData, WidgetKit, AlarmKit, WeatherKit, StoreKit 2, Live Activities, watchOS
+- Desktop and shipping: Rust, Tauri, Xcode Cloud, Swift Testing, Git, App Store Connect
 
 [All apps](https://weskcode.github.io/littlelink/) · [Email](mailto:weskcode@duck.com) · [X](https://x.com/weskcode) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/)
