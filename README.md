@@ -1,8 +1,10 @@
+<a href="https://weskcode.github.io/weskcode/" title="Open interactive shipping timeline">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
   <img alt="Wes Keetch 12-month shipping timeline and contribution heatmap" src="assets/heatmap-dark.svg" width="100%">
 </picture>
+</a>
 
 # Wes Keetch
 
@@ -43,6 +45,26 @@ Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · 
       <strong><a href="https://apps.apple.com/us/app/toilet-health-timer-rhoids/id6772689484">RHOIDS</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/open-source-mit.svg" height="18" align="absmiddle" alt="Open Source · MIT"> <img src="assets/badges/started-aug-2026.svg" height="18" align="absmiddle" alt="Started Aug 2026"> <img src="assets/badges/updated-nov-2026.svg" height="18" align="absmiddle" alt="Updated Nov 2026"><br>
       Private iPhone and Apple Watch bathroom timer with Live Activities, Focus Lock, and 12 languages.<br>
       <sub><a href="https://apps.apple.com/us/app/toilet-health-timer-rhoids/id6772689484">App Store</a> · <a href="https://github.com/weskcode/rhoids">GitHub</a> · watchOS · AlarmKit, WidgetKit, StoreKit 2</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="68" align="center" valign="middle">
+      <a href="https://apps.apple.com/us/app/words-of-winter-quote-quiz/id6760928987"><img src="assets/icons/words-of-winter.png" width="48" height="48" alt="Words of Winter"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://apps.apple.com/us/app/words-of-winter-quote-quiz/id6760928987">Words of Winter</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/started-jul-2026.svg" height="18" align="absmiddle" alt="Started Jul 2026"> <img src="assets/badges/updated-dec-2026.svg" height="18" align="absmiddle" alt="Updated Dec 2026"><br>
+      Dark fantasy quotes and trivia built in Swift 6 and SwiftData.<br>
+      <sub><a href="https://apps.apple.com/us/app/words-of-winter-quote-quiz/id6760928987">App Store</a> · <a href="https://words-of-winter.apphq.online/">Website</a> · iPadOS · Swift 6, SwiftUI, SwiftData</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="68" align="center" valign="middle">
+      <a href="https://apps.apple.com/us/app/quote-reaper/id6761140857"><img src="assets/icons/quotereaper.png" width="48" height="48" alt="QuoteReaper"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://apps.apple.com/us/app/quote-reaper/id6761140857">QuoteReaper</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/app-store.svg" height="18" align="absmiddle" alt="App Store"> <img src="assets/badges/started-mar-2026.svg" height="18" align="absmiddle" alt="Started Mar 2026"> <img src="assets/badges/updated-dec-2026.svg" height="18" align="absmiddle" alt="Updated Dec 2026"><br>
+      Unofficial Red Rising companion with 213 quotes, a daily widget, and trivia.<br>
+      <sub><a href="https://apps.apple.com/us/app/quote-reaper/id6761140857">App Store</a> · <a href="https://quotereaper.apphq.online/">Website</a> · iPadOS · SwiftUI, WidgetKit</sub>
     </td>
   </tr>
 </table>
@@ -107,24 +129,6 @@ Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · 
     <td valign="middle">
       <strong><a href="https://github.com/weskcode/unstuck-privacy">Unstuck</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-sep-2026.svg" height="18" align="absmiddle" alt="Started Sep 2026"><br>
       Name what you are avoiding, spot the blocker, and start a 2-minute step.
-    </td>
-  </tr>
-  <tr>
-    <td width="44" align="center" valign="middle">
-      <a href="https://quotereaper.apphq.online/"><img src="assets/icons/quotereaper.png" width="26" height="26" alt="QuoteReaper"></a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://quotereaper.apphq.online/">QuoteReaper</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-mar-2026.svg" height="18" align="absmiddle" alt="Started Mar 2026"><br>
-      Unofficial Red Rising companion with 213 quotes, a daily widget, and trivia.
-    </td>
-  </tr>
-  <tr>
-    <td width="44" align="center" valign="middle">
-      <a href="https://words-of-winter.apphq.online/"><img src="assets/icons/words-of-winter.png" width="26" height="26" alt="Words of Winter"></a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://words-of-winter.apphq.online/">Words of Winter</a></strong> &nbsp;<img src="assets/badges/ios.svg" height="18" align="absmiddle" alt="iOS"> <img src="assets/badges/in-development.svg" height="18" align="absmiddle" alt="In Development"> <img src="assets/badges/started-jul-2026.svg" height="18" align="absmiddle" alt="Started Jul 2026"><br>
-      Dark fantasy quotes and trivia built in Swift 6 and SwiftData.
     </td>
   </tr>
 </table>
