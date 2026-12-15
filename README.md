@@ -1,8 +1,10 @@
+<a href="https://weskcode.github.io/weskcode/" title="Open interactive shipping timeline">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
   <img alt="Wes Keetch 12-month shipping timeline and contribution heatmap" src="assets/heatmap-dark.svg" width="100%">
 </picture>
+</a>
 
 # Wes Keetch
 

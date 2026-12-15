@@ -32,12 +32,12 @@ git pull --ff-only origin main --quiet
 
 python3 scripts/update-heatmap.py
 
-if git diff --quiet assets/heatmap-dark.svg assets/heatmap-light.svg; then
+if [[ -z "$(git status --porcelain -- assets/heatmap-dark.svg assets/heatmap-light.svg index.html)" ]]; then
   echo "[$(timestamp)] Heatmap unchanged; nothing to push."
   exit 0
 fi
 
-git add assets/heatmap-dark.svg assets/heatmap-light.svg
+git add assets/heatmap-dark.svg assets/heatmap-light.svg index.html
 git commit -m "Update shipping timeline heatmap" --quiet
 git push origin main --quiet
 echo "[$(timestamp)] Pushed updated heatmap ($(git rev-parse --short HEAD))."
