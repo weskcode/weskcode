@@ -97,8 +97,8 @@ Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · 
 ## Open source contributions
 
 - [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios/pull/37134): 1 merged PR that flips pinned shortcut and Pin/Unpin icons for right-to-left languages (issue [#34581](https://github.com/mozilla-mobile/firefox-ios/issues/34581), closed).
-- [PortableDoughnut/iOS-Dev-Calendar](https://github.com/PortableDoughnut/iOS-Dev-Calendar/pulls?q=is%3Apr+is%3Amerged+author%3Aweskcode): 11 merged PRs (CalendarView, TaskView, CSV/JSON loaders, Swift model refactors).
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/issues?q=author%3Aweskcode): 6 issues filed (3 closed) across iOS, macOS permissions, chat layout, and threads.
+- [PortableDoughnut/iOS-Dev-Calendar](https://github.com/PortableDoughnut/iOS-Dev-Calendar/pulls?q=is%3Apr+is%3Amerged+author%3Aweskcode): 11 merged PRs (CalendarView, TaskView, CSV/JSON loaders, Swift model refactors) and 31 issues filed (9 closed) on design, accessibility, and documentation.
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/issues?q=author%3Aweskcode): 6 issues filed (3 open, 3 closed) across iOS, macOS permissions, chat layout, and threads.
 - [elie222/rakazo](https://github.com/elie222/rakazo/issues?q=author%3Aweskcode): 2 issues filed (both closed) for a sign-in model bug and per-message cost hover.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code/issues/45850) and [omacom/omarchy](https://github.com/omacom/omarchy/issues/19343): bug reports on agent wait calls (closed) and non-interactive shell updates.
 
