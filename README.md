@@ -12,7 +12,7 @@ iOS and macOS engineer in NYC.
 
 I build native Apple apps in Swift 6, SwiftUI, and SwiftData, plus desktop apps in Rust.
 
-Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/) · [All apps](https://weskcode.github.io/littlelink/)
+Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/) · [All apps](https://keetch.app/)
 
 ## On the App Store (iOS)
 
@@ -139,4 +139,4 @@ Open to iOS and macOS roles · [weskcode@duck.com](mailto:weskcode@duck.com) · 
 - Apple: Swift 6, SwiftUI, SwiftData, WidgetKit, AlarmKit, WeatherKit, StoreKit 2, Live Activities, watchOS
 - Desktop and shipping: Rust, Tauri, Xcode Cloud, Swift Testing, Git, App Store Connect
 
-[All apps](https://weskcode.github.io/littlelink/) · [Email](mailto:weskcode@duck.com) · [X](https://x.com/weskcode) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/)
+[All apps](https://keetch.app/) · [Email](mailto:weskcode@duck.com) · [X](https://x.com/weskcode) · [LinkedIn](https://www.linkedin.com/in/wesley-keetch/)
