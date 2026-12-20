@@ -689,7 +689,7 @@ def render_index_html(dark_svg: str, light_svg: str, icon_uris: dict[str, str]) 
   <footer>
     <nav aria-label="Profile links">
       <a href="https://github.com/weskcode" rel="noopener noreferrer">&larr; GitHub profile</a>
-      <a href="https://weskcode.github.io/littlelink/" rel="noopener noreferrer">All apps</a>
+      <a href="https://keetch.app/" rel="noopener noreferrer">All apps</a>
     </nav>
     <span>Static HTML · Zero scripts · No tracking</span>
   </footer>
